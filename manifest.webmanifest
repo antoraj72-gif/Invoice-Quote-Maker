@@ -1,0 +1,16 @@
+{
+  "id": "/Invoice-Quote-Maker/",
+  "name": "Invoice and Quote Maker",
+  "short_name": "Quote Maker",
+  "description": "Say it. Quote it. Bill it – in one tap. Offline GST quotes and invoices.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F7F7FB",
+  "theme_color": "#3730A3",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
