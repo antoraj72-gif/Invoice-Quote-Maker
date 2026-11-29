@@ -1,4 +1,4 @@
-# Invoice and Quote Maker
+# Smart Invoice and Quote Generator
 
 Say it. Quote it. Bill it – in one tap.
 

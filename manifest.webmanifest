@@ -1,7 +1,7 @@
 {
   "id": "/Invoice-Quote-Maker/",
-  "name": "Invoice and Quote Maker",
-  "short_name": "Quote Maker",
+  "name": "Smart Invoice and Quote Generator",
+  "short_name": "Smart Invoice",
   "description": "Say it. Quote it. Bill it – in one tap. Offline GST quotes and invoices.",
   "start_url": "./",
   "scope": "./",
